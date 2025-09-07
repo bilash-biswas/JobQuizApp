@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0" />
+
+    <!-- Person Silhouette -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M100,60 a20,20 0 1,1 -0.001,0.001Z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M80,90 h40 v30 a5,5 0 0,1 -5,5 h-30 a5,5 0 0,1 -5,-5 v-30Z" />
+
+    <!-- Door Frame -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M140,70 v60 a10,10 0 0,1 -10,10 h-60 a10,10 0 0,1 -10,-10 v-60 a10,10 0 0,1 10,-10 h60 a10,10 0 0,1 10,10Z" />
+
+    <!-- Door -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M135,75 v50 a5,5 0 0,1 -5,5 h-50 a5,5 0 0,1 -5,-5 v-50 a5,5 0 0,1 5,-5 h50 a5,5 0 0,1 5,5Z" />
+
+    <!-- Door Handle -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M125,100 a5,5 0 1,1 -0.001,0.001Z" />
+
+    <!-- Exit Arrow -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M150,100 h15 m-5,-5 l5,5 -5,5"
+        android:strokeWidth="3"
+        android:strokeColor="#1976D2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+
+    <!-- Welcome Shadow Effect -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M140,70 a5,5 0 0,1 5,5 v60 a5,5 0 0,1 -5,5"
+        android:fillAlpha="0.3" />
+
+</vector>
